@@ -14,7 +14,9 @@ bin/
 # Run directories
 run/
 runs/
-
+mods/
+logs/
+docs/
 # Local dependency jars
 libs/*.jar
 

@@ -2,11 +2,24 @@
   "required": true,
   "minVersion": "0.8",
   "package": "com.kaduvill.capnsbeeaddon.mixin",
+  "plugin": "com.kaduvill.capnsbeeaddon.mixin.CapnsBeeAddonMixinLoader",
   "compatibilityLevel": "JAVA_8",
   "refmap": "capnsbeeaddon.refmap.json",
   "mixins": [
+    "careerbees.tweaks.CareerBeeEntryRevealMixin",
+    "careerbees.tweaks.EffectAccelerationExtraTicksMixin",
+    "careerbees.tweaks.EffectSharpenLimitsMixin",
+    "careerbees.tweaks.EffectArmorerLimitsMixin",
+    "careerbees.tweaks.EffectDiggingFortuneMixin",
+    "careerbees.tweaks.EffectOreCrushingOutputMixin",
     "careerbees.EffectAccelerationMixin",
     "careerbees.EffectAccelerationAccessor",
+    "careerbees.EffectDiggingMixin",
+    "careerbees.EntityBeeSwarmHoneySmelterMixin",
+    "careerbees.EffectAssassinMixin",
+    "careerbees.EffectPowerOverflowMixin",
+    "careerbees.EffectPowerSidedEnergyMixin",
+    "careerbees.EffectBuisnessTradeGenerationMixin",
     "forestry.BeekeepingLogicProductNullifierMixin",
     "forestry.BeeCanWorkEnvironmentFastPathMixin",
     "forestry.QueenCanWorkCacheMixin",
@@ -14,6 +27,10 @@
     "gendustry.TileApiaryServerTickClosureAccessor",
     "gendustry.TileApiaryRedstoneLookupMixin",
     "gendustry.TileApiaryEmptyCoverTickMixin"
+  ],
+  "client": [
+    "client.CareerBeeEffectDescriptionMixin",
+    "client.ForestryApiaryTerritoryMixin"
   ],
   "injectors": {
     "defaultRequire": 1

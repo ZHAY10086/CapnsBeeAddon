@@ -1,3 +1,4 @@
+## GUI
 gui.capnsbeeaddon.territory.show=Show Career Bee territory
 gui.capnsbeeaddon.territory.hide=Hide Career Bee territory
 gui.capnsbeeaddon.territory.effect=Effect: %s
@@ -19,15 +20,15 @@ gui.capnsbeeaddon.temporal.status.active=State: Source capable of running Tempor
 gui.capnsbeeaddon.temporal.legend.territory=Temporal scan territory
 gui.capnsbeeaddon.temporal.legend.qualified=Eligible for selected source's next unsuppressed scan
 gui.capnsbeeaddon.temporal.legend.excluded=Excluded by current targeting rules
-gui.capnsbeeaddon.temporal.tiles.qualified=TileEntities qualified: %s; shown %s; omitted %s
-gui.capnsbeeaddon.temporal.tiles.excluded=TileEntities excluded: %s; shown %s; omitted %s
-gui.capnsbeeaddon.temporal.random.qualified=Random-tick blocks qualified: %s; shown %s; omitted %s
-gui.capnsbeeaddon.temporal.random.excluded=Random-tick blocks excluded: %s; shown %s; omitted %s
+gui.capnsbeeaddon.temporal.tiles=TE: qualified %s (%s shown), excluded %s (%s shown)
+gui.capnsbeeaddon.temporal.random=Random tick: qualified %s (%s shown), excluded %s (%s shown)
 gui.capnsbeeaddon.temporal.chunks=Loaded territory chunks: %s / %s; unloaded not inspected: %s
 gui.capnsbeeaddon.temporal.inspected=Snapshot inspected TE entries: %s; block positions: %s
 gui.capnsbeeaddon.temporal.global=Qualified TileEntities registered globally now: %s / %s (source ownership unknown)
 gui.capnsbeeaddon.temporal.source_registered=Source position is globally registered; its next scan can be suppressed
 
+
+## ITEMS
 item.capnsbeeaddon.territory_restrictor.name=Territory Restrictor Upgrade
 
 item.capnsbeeaddon.temporal_focus_apiary.name=Temporal Apiary Focus Upgrade
@@ -46,7 +47,231 @@ item.capnsbeeaddon.product_nullifier.name=Product Nullifier Upgrade
 item.capnsbeeaddon.product_nullifier.detail.1=* Normal bee products are not generated
 item.capnsbeeaddon.product_nullifier.detail.2=* Bee effects and lifecycle continue
 
-#maybe?
-#item.capnsbeeaddon.temporal_focus_apiary.detail.1=* Temporal acceleration: Industrial Apiaries only
-#item.capnsbeeaddon.temporal_focus_apiary.detail.2=* Other machines and blocks unaffected
+tooltip.capnsbeeaddon.bee_gun.description=Shoots bee effects
+tooltip.capnsbeeaddon.bee_gun.select_chamber=Sneak + Scroll: Select chamber
+tooltip.capnsbeeaddon.bee_gun.open_chambers=Sneak + Right-click: Open bee chambers
 
+tooltip.capnsbeeaddon.alveary_frame.description=Adds one frame slot to an Alveary
+tooltip.capnsbeeaddon.mutation_frame.description=Mutation chance ×10
+tooltip.capnsbeeaddon.mutation_frame.genetic_decay=Genetic decay ×3
+tooltip.capnsbeeaddon.poison_frame.description=Queen lifespan ×0.1
+tooltip.capnsbeeaddon.poison_frame.genetic_decay=Genetic decay ×2
+tooltip.capnsbeeaddon.poison_frame.warning=Poisons nearby mobs and players
+tooltip.capnsbeeaddon.pheremone_frame.description=Occasionally produces pheromones
+tooltip.capnsbeeaddon.settings_frame.description=Right-click to configure Career Bee effects
+tooltip.capnsbeeaddon.settings_frame.apiary_only=For Apiaries only
+tooltip.capnsbeeaddon.flower_pedestal.description=Holds items for Career Bees
+tooltip.capnsbeeaddon.bee_armor.description=Provides Apiarist protection
+tooltip.capnsbeeaddon.triquetra.description=Right-click compatible blocks to cycle their color
+
+
+
+
+## JEI
+jei.capnsbeeaddon.base_rate=Base rate: %s ticks
+jei.capnsbeeaddon.base_rate_single=Base rate: %s tick
+jei.capnsbeeaddon.base_rate_per_application=Base rate per application: %s ticks
+jei.capnsbeeaddon.output_range=Output %s-%s
+jei.capnsbeeaddon.operations=Operations: %s
+jei.capnsbeeaddon.processing_chance=20%% chance per attempt
+jei.capnsbeeaddon.any_species=Any species
+
+jei.capnsbeeaddon.effect_modifiers=Effect modifiers
+jei.capnsbeeaddon.effect_modifiers.speed_gene=Speed gene: %s
+jei.capnsbeeaddon.effect_modifiers.production=Production modifiers: %s
+jei.capnsbeeaddon.effect_modifiers.yes=Yes
+jei.capnsbeeaddon.effect_modifiers.no=No
+jei.capnsbeeaddon.effect_modifiers.attempt_rate=Affects attempt frequency
+jei.capnsbeeaddon.effect_modifiers.energy_output=Affects RF output
+jei.capnsbeeaddon.effect_modifiers.clockwork_winding=Affects engine winding
+
+jei.capnsbeeaddon.crusher.title=Ore Crusher Bee
+
+jei.capnsbeeaddon.honey_smelter.title=Honey-Smelter Bee
+
+jei.capnsbeeaddon.chef.title=Chef Bee
+jei.capnsbeeaddon.chef.per_application=Adds 0.5 absorption hearts per application
+jei.capnsbeeaddon.chef.applications=Applications: %s
+
+jei.capnsbeeaddon.lumber.title=Lumber Bee
+jei.capnsbeeaddon.lumber.input=Nearby tree; not consumed
+
+jei.capnsbeeaddon.mason.title=Mason Bee
+jei.capnsbeeaddon.mason.description=Transforms nearby blocks
+jei.capnsbeeaddon.mason.further=Can be converted further into Stone Bricks
+
+jei.capnsbeeaddon.miner.title=Miner Bees
+jei.capnsbeeaddon.miner.description=Mines ores
+jei.capnsbeeaddon.miner.fortune=Mines ores with Fortune %s
+jei.capnsbeeaddon.miner.silky=Mines ores with Silk Touch I
+
+jei.capnsbeeaddon.armorer.title=Armorer Bee
+jei.capnsbeeaddon.sharpening.title=Sharpening Bee
+jei.capnsbeeaddon.smelter.title=Smelter Bee
+
+jei.capnsbeeaddon.police.title=Police Bee
+jei.capnsbeeaddon.police.description=Attacks hostile mobs
+jei.capnsbeeaddon.police.target=Nearby hostile mob
+jei.capnsbeeaddon.police.neutral=Includes neutral monsters
+jei.capnsbeeaddon.police.any_mob=Any hostile mob
+jei.capnsbeeaddon.police.output=Random mob loot
+jei.capnsbeeaddon.police.collected=Collected on Police kills
+jei.capnsbeeaddon.police.report=Created on Police kills
+jei.capnsbeeaddon.police.report_details=Records the mob and collected drops
+
+jei.capnsbeeaddon.taxcollector.title=Taxcollector Bee
+jei.capnsbeeaddon.taxcollector.scope=Any hostile mob
+jei.capnsbeeaddon.taxcollector.input=Nearby hostile mob; not consumed
+jei.capnsbeeaddon.taxcollector.output=Random mob loot
+
+jei.capnsbeeaddon.thief.title=Thief Bee
+jei.capnsbeeaddon.thief.description=Steals up to 1 item
+jei.capnsbeeaddon.thief.scope=Does not steal from mobs or machines
+jei.capnsbeeaddon.thief.protection=Apiarist protection prevents stealing
+jei.capnsbeeaddon.thief.item=Random inventory slot, including armor and offhand
+
+jei.capnsbeeaddon.assassin.title=Assassin Bee
+jei.capnsbeeaddon.assassin.scope=Kills nearby queens
+jei.capnsbeeaddon.assassin.princess=Pristine stock guarantees a princess
+jei.capnsbeeaddon.assassin.drones=Drone count depends on fertility
+
+jei.capnsbeeaddon.repair.title=Repair Bee
+jei.capnsbeeaddon.repair.per_operation=1 durability per operation
+
+jei.capnsbeeaddon.retraining.title=Retraining
+jei.capnsbeeaddon.retraining.description=Restores effect gene
+
+jei.capnsbeeaddon.priest.title=Priest Bee
+jei.capnsbeeaddon.priest.any_equipment=Any enchantable equipment
+jei.capnsbeeaddon.priest.random_enchantments=Random enchantments
+jei.capnsbeeaddon.priest.bookshelves=Bookshelves boost power
+
+jei.capnsbeeaddon.husbandry.title=Husbandry Bee
+jei.capnsbeeaddon.husbandry.input=Parents are not consumed
+jei.capnsbeeaddon.husbandry.baby=Baby
+jei.capnsbeeaddon.husbandry.limit=Pauses with 17+ eligible adults in territory
+jei.capnsbeeaddon.husbandry.any_animal=Any breedable animal
+
+jei.capnsbeeaddon.butcher.title=Butcher Bee
+jei.capnsbeeaddon.butcher.input=Leaves 2 adults of each type alive
+jei.capnsbeeaddon.butcher.output=Random animal loot
+jei.capnsbeeaddon.butcher.scope=Kills surplus adults
+jei.capnsbeeaddon.butcher.any_animal=Any adult animal
+
+jei.capnsbeeaddon.business.title=Business Bee
+jei.capnsbeeaddon.business.attempts=Attempts per activation: 1
+jei.capnsbeeaddon.business.pool=Items to sell
+jei.capnsbeeaddon.business.pool_hint=Randomly chooses trades
+jei.capnsbeeaddon.junk_seller.title=Junk Seller Bee
+jei.capnsbeeaddon.junk_seller.attempts=Attempts per activation: 2-11
+jei.capnsbeeaddon.junk_seller.pool=Possible purchases
+jei.capnsbeeaddon.junk_seller.pool_hint=Randomly chooses purchases
+jei.capnsbeeaddon.trading.page=Page %s / %s
+jei.capnsbeeaddon.trading.amounts_vary=Amounts may vary
+jei.capnsbeeaddon.trading.random_enchants=May have random enchants
+jei.capnsbeeaddon.trading.fake_copy=Fake cardboard copy
+jei.capnsbeeaddon.trading.adjacent=Payment: adjacent inventories
+
+jei.capnsbeeaddon.clockwork.title=Clockwork Bee
+jei.capnsbeeaddon.clockwork.description=Winds up Clockwork Engines
+jei.capnsbeeaddon.clockwork.engine=Not consumed
+
+jei.capnsbeeaddon.medical.target=Living entities
+jei.capnsbeeaddon.medical.players=Players
+jei.capnsbeeaddon.medical.hostile_mobs=Hostile mobs
+jei.capnsbeeaddon.medical.animals=Animals
+
+jei.capnsbeeaddon.doctor.title=Doctor Bee
+jei.capnsbeeaddon.doctor.description=Heals entities
+jei.capnsbeeaddon.doctor.effect=Applies Regeneration I (0:04)
+jei.capnsbeeaddon.doctor.healing=Also instantly heals 0.25 hearts
+
+jei.capnsbeeaddon.plague.title=Plague Bee
+jei.capnsbeeaddon.plague.effect=Clears potion effects
+jei.capnsbeeaddon.plague.healing=Also instantly heals 0.05 hearts
+jei.capnsbeeaddon.plague.cleansing=Removes milk-curable potion effects
+jei.capnsbeeaddon.plague.beneficial=Includes beneficial effects
+jei.capnsbeeaddon.plague.scope=Non-undead entities only
+jei.capnsbeeaddon.plague.undead=Undead: attempts Poison I (0:04)
+jei.capnsbeeaddon.plague.undead_immunity=Vanilla undead are immune to Poison
+jei.capnsbeeaddon.plague.curing.effect=Cures zombie villagers
+jei.capnsbeeaddon.plague.curing.target=Zombie villager
+jei.capnsbeeaddon.plague.curing.timer=Curing takes up to 100 seconds
+
+jei.capnsbeeaddon.electrician.title=Electrician Bee
+jei.capnsbeeaddon.electrician.chance=10%% chance per attempt
+jei.capnsbeeaddon.electrician.damage=Lightning damage
+jei.capnsbeeaddon.electrician.amount=Deals 0.05 hearts per hit
+jei.capnsbeeaddon.electrician.pig=Transforms pigs
+jei.capnsbeeaddon.electrician.villager=Transforms villagers
+jei.capnsbeeaddon.electrician.creeper=Charges creepers
+jei.capnsbeeaddon.electrician.charged=Charged Creeper
+
+jei.capnsbeeaddon.devil.title=Devil Bee
+jei.capnsbeeaddon.devil.description=Starts nearby fires
+jei.capnsbeeaddon.devil.chance=1%% chance per attempt
+
+jei.capnsbeeaddon.mad_scientist.title=Mad Scientist Bee
+jei.capnsbeeaddon.mad_scientist.description=Cause random explosions
+jei.capnsbeeaddon.mad_scientist.chance=5%% chance per attempt
+
+jei.capnsbeeaddon.quantum.title=Teleposition
+jei.capnsbeeaddon.quantum.description=Randomly swaps blocks
+jei.capnsbeeaddon.quantum.eligible=Any eligible block
+jei.capnsbeeaddon.quantum.matching=Swaps ordinary, matching blocks
+
+jei.capnsbeeaddon.collecting.title=Collecting Bee
+jei.capnsbeeaddon.collecting.description=Collects dropped items
+
+jei.capnsbeeaddon.energy.title=Energy Bee
+jei.capnsbeeaddon.energy.description=Powers adjacent blocks
+jei.capnsbeeaddon.energy.example_rate=Example output: %s RF/t
+jei.capnsbeeaddon.energy.example_speed=Speed gene: Slow (0.8)
+jei.capnsbeeaddon.energy.example_production=Production modifiers: ×1
+
+jei.capnsbeeaddon.bensen.title=Bensen Bee
+jei.capnsbeeaddon.bensen.description=Plays jazz
+jei.capnsbeeaddon.bensen.band=Multiple bees form a band
+
+jei.capnsbeeaddon.temporal.title=Temporal Bee
+jei.capnsbeeaddon.temporal.description=Accelerates nearby blocks
+
+jei.capnsbeeaddon.dire.title=Dire Bee
+jei.capnsbeeaddon.dire.description=Builds a house
+jei.capnsbeeaddon.dire.placed=Placed directly in the world
+
+jei.capnsbeeaddon.artistic.title=Artistic Bee
+jei.capnsbeeaddon.artistic.description=Decorates your walls
+jei.capnsbeeaddon.artistic.placed=Placed directly on a nearby wall
+jei.capnsbeeaddon.artistic.wall=Requires free wall space nearby
+
+jei.capnsbeeaddon.nca.title=N.C.A.
+jei.capnsbeeaddon.nca.description=Spawns creepers
+jei.capnsbeeaddon.nca.wither=Wither I (0:50)
+jei.capnsbeeaddon.nca.explosion=Base explosion strength: 5
+jei.capnsbeeaddon.nca.loot=No normal death loot
+
+jei.capnsbeeaddon.attached.attach=Sneak + Right-click an apiary to attach it
+jei.capnsbeeaddon.attached.princess=Requires a princess
+jei.capnsbeeaddon.attached.drone=Requires a drone
+
+jei.capnsbeeaddon.yente.title=Yente Bee
+jei.capnsbeeaddon.yente.description=Automates breeding
+
+jei.capnsbeeaddon.student.title=Student Bee
+jei.capnsbeeaddon.student.description=Warns of housing problems
+jei.capnsbeeaddon.student.flowers=Missing flowers
+jei.capnsbeeaddon.student.queen=No queen
+jei.capnsbeeaddon.student.drone=No drone
+jei.capnsbeeaddon.student.space=No room for products
+
+
+## The One Probe integration (optional)
+top.capnsbeeaddon.yente=Yente attached
+top.capnsbeeaddon.student=Student attached
+
+
+## Career Bee effect descriptions (overrides)
+effect.capnsbeeaddon.miner.fortune.desc=Mines ores (with Fortune %s)
+effect.capnsbeeaddon.police.desc=Attacks nearby monsters and collects their drops. Counts as player kills
+effect.capnsbeeaddon.crusher.desc=Grinds up any metal ores placed on flower pedastals, to give %s-%s dust
